@@ -82,7 +82,7 @@ export class SimTeam {
       lineX: 0,
       chaser: null,
       chaserTime: 0,
-      timer: Math.random() * 0.2,
+      timer: match.rng.next() * 0.2,
       calledPresser: null,
     };
     const byId = new Map<string, PlayerData>(data.squad.map((p) => [p.id, p]));

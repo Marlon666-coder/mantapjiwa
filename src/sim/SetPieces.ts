@@ -150,7 +150,7 @@ export function arrangeGoalKick(team: SimTeam, spot: Vector3): SimPlayer {
     opp.toWorld(Math.min(0.7, slot.x + 0.1), slot.z, tmp);
     // Stay out of the penalty area.
     const depthInOurBox = (tmp.x - team.ownGoalX) * team.dir;
-    if (depthInOurBox < PITCH.boxDepth + 1.5 && !p.isGK) tmp.x = team.ownGoalX + team.dir * (PITCH.boxDepth + 2 + Math.random() * 3);
+    if (depthInOurBox < PITCH.boxDepth + 1.5 && !p.isGK) tmp.x = team.ownGoalX + team.dir * (PITCH.boxDepth + 2 + (p.slot % 4) * 0.8);
     place(p, tmp.x, tmp.z, spot.x, spot.z);
   }
   return gk;

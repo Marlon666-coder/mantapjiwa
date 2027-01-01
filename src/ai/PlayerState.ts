@@ -32,7 +32,7 @@ export function getAI(p: SimPlayer): PlayerAIState {
   const bag = p.ai as { s?: PlayerAIState };
   if (!bag.s) {
     bag.s = {
-      decide: Math.random() * 0.3,
+      decide: 0,
       plan: 'none',
       planTime: 0,
       dribbleTarget: new Vector3(),
