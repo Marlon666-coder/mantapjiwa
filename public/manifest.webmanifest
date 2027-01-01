@@ -1,0 +1,12 @@
+{
+  "name": "PROJECT STADIUM",
+  "short_name": "Stadium",
+  "description": "A 3D football game that runs in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070b12",
+  "theme_color": "#070b12",
+  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

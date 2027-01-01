@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.vite/
+test-results/
+e2e-output/
+*.local
+
+.kiro/
+e2e-output/

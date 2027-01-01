@@ -1,0 +1,78 @@
+import type { StadiumDef } from './types';
+
+export const STADIUMS: StadiumDef[] = [
+  {
+    id: 'garuda-arena',
+    name: 'Arena Nusantara',
+    city: 'Nusantara',
+    capacity: 62000,
+    description: 'Two-tier bowl with a full ring roof. Loud, packed and at its best under the lights.',
+    tiers: 2,
+    roof: 'full',
+    seatColors: ['#b71c1c', '#d32f2f', '#eeeeee'],
+    structureColor: '#2b2f36',
+    roofColor: '#dfe3e8',
+    accentColor: '#e53935',
+    defaultTime: 'night',
+    standDepth: 1,
+    crowdDensity: 0.95,
+    floodlights: 'roof',
+  },
+  {
+    id: 'harbor-park',
+    name: 'Harbor Park',
+    city: 'Port Azure',
+    capacity: 34000,
+    description: 'A classic single-tier ground with four corner floodlight towers, close to the pitch.',
+    tiers: 1,
+    roof: 'partial',
+    seatColors: ['#1e3a8a', '#1d4ed8', '#e5e7eb'],
+    structureColor: '#3a3f47',
+    roofColor: '#9aa4b1',
+    accentColor: '#1e88e5',
+    defaultTime: 'day',
+    standDepth: 0.8,
+    crowdDensity: 0.82,
+    floodlights: 'towers',
+  },
+  {
+    id: 'crown-dome',
+    name: 'Crown Dome',
+    city: 'Atlas City',
+    capacity: 78000,
+    description: 'A modern super-stadium with steep upper tiers and a glowing roof edge.',
+    tiers: 2,
+    roof: 'full',
+    seatColors: ['#263238', '#37474f', '#26c6da'],
+    structureColor: '#1d2329',
+    roofColor: '#cfd8dc',
+    accentColor: '#26c6da',
+    defaultTime: 'sunset',
+    standDepth: 1.15,
+    crowdDensity: 1,
+    floodlights: 'roof',
+  },
+  {
+    id: 'training-ground',
+    name: 'Training Ground',
+    city: 'Academy',
+    capacity: 800,
+    description: 'Quiet training complex with a small stand. Used by Training mode.',
+    tiers: 1,
+    roof: 'none',
+    seatColors: ['#455a64', '#546e7a'],
+    structureColor: '#37474f',
+    roofColor: '#90a4ae',
+    accentColor: '#66bb6a',
+    defaultTime: 'day',
+    standDepth: 0.28,
+    crowdDensity: 0.05,
+    floodlights: 'towers',
+  },
+];
+
+export const MATCH_STADIUMS = STADIUMS.filter((s) => s.id !== 'training-ground');
+
+export function stadiumById(id: string): StadiumDef {
+  return STADIUMS.find((s) => s.id === id) ?? STADIUMS[0];
+}
